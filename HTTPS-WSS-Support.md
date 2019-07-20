@@ -43,4 +43,4 @@ After change, point url to `wss://127.0.0.1:12212` instead of `ws://127.0.0.1:12
 
 But wait, it's normally impossible to obtain valid certificates signed for 127.0.0.1.
 
-Getting valid certificates would be [another long story](wiki/TLS-Certificate)
+Getting valid certificates would be [another long story](../wiki/TLS-Certificate)
