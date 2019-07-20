@@ -4,13 +4,13 @@ WHB is usually listening on 127.0.0.1.
 
 But it's normally impossible to obtain valid certificates signed for that.
 
-A common workaround is to point your (sub-)domain A Record to 127.0.0.1,
+A common workaround is to point your (sub-)domain A Record to 127.0.0.1, and obtain certificate with that
 
-and obtain certificate with that (e.g. local.tiger-workshop.com points to 127.0.0.1).
-
-Requirement: A domain name with access to DNS
+e.g. local.tiger-workshop.com points to 127.0.0.1
 
 ### Let's Encrypt
+
+Requirement: Domain name with access to DNS
 
 Pros: Free, easy
 
@@ -22,6 +22,8 @@ Example: `letsencrypt -d local.tiger-workshop.com --manual --preferred-challenge
 
 ### Paid certificates
 
+Requirement: Domain name and $$$
+
 Pros: Valid for 365 days or longer
 
 Cons: $$$, need more manual works
@@ -32,10 +34,10 @@ Example: https://www.digicert.com/csr-creation.htm
 
 ### Why we can't provide certificate for you
 
-Hey, you already own a domain. Why don't you purchase a certificate and ship it with application?
+Hey, you already own a domain. Why don't you purchase a certificate and ship it with this application?
 
-Because shipping private key with application is considered kind of "key-compromise",
+Because shipping private key with application is considered kind of "key-compromise".
 
-and the certificate will be revoked by CA, it's very easily detected especially for open-source projects.
+The certificate will be revoked by CA. It's very easily detected especially for open-source projects.
 
 Read more: https://letsencrypt.org/docs/certificates-for-localhost/
