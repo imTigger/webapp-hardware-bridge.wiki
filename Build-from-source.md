@@ -1,4 +1,4 @@
-## Howto: Build from source
+## Build from source
 
 - JDK 8 with JRE, [Amazon Corretto 8](https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html) Recommanded
 - Intelij IDEA (Both Community and Ultimate works)
