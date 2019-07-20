@@ -41,4 +41,4 @@ Upon start, application should pickup your certificate and start listening on `w
 
 But wait, it's normally impossible to obtain valid certificates signed for 127.0.0.1.
 
-Getting valid certificates would be [another story](TLS Certificate)
+Getting valid certificates would be [another long story](wiki/TLS-Certificate)
