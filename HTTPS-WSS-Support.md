@@ -5,7 +5,7 @@ to connect non-secured WebSocket server.
 
 Either of below methods required to workaround this:
 
-### Allow connect to non-secure WebSocket server from HTTPS website
+### Allow non-secure WebSocket server from HTTPS website (Not recommended)
 
 Warning: These setting can open a security hole, use on development environment only
 
@@ -17,7 +17,7 @@ Chrome: Add `--allow-running-insecure-content` to launching argument
 
 Available since Version 0.9 (Unreleased)
 
-Enable `tls_enabled` in `config.json` and relaunch the application.
+Set `tls.enabled` to true, `tls.selfSigned` to true in `config.json` and relaunch the application.
 
 Upon start, application should generate a self-signed certificate 
 
@@ -33,10 +33,8 @@ After change, point url to `wss://127.0.0.1:12212` instead of `ws://127.0.0.1:12
 
 Available since Version 0.9 (Unreleased)
 
-Untested
+Copy your certificate and private key to `tls` directory.
 
-Copy your certificate and private key to `tls/tls.crt` and `tls/tls.key`.
-
-Enable `tls_enabled` in `config.json` and relaunch the application.
+Set `tls.enabled` to true, `tls.selfSigned` to false, `tls.cert` and `tls.key` in `config.json` and relaunch the application.
 
 Upon start, application should pickup your certificate and start listening on `wss://127.0.0.1:12212` with secured connection.
