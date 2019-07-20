@@ -38,3 +38,7 @@ Copy your certificate and private key to `tls` directory.
 Set `tls.enabled` to true, `tls.selfSigned` to false, `tls.cert` and `tls.key` in `config.json` and relaunch the application.
 
 Upon start, application should pickup your certificate and start listening on `wss://127.0.0.1:12212` with secured connection.
+
+But wait, it's normally impossible to obtain valid certificates signed for 127.0.0.1.
+
+Getting valid certificates would be [another story](TLS Certificate)
