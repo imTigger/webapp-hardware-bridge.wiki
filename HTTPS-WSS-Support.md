@@ -15,7 +15,7 @@ Chrome: Add `--allow-running-insecure-content` to launching argument
 
 ### Enable WebSocket Secure (WSS) with self-signed certificate
 
-Available since Version 0.9 (Unreleased)
+Available since Version 0.9, WHB have built-in ability to generate self-signed certificate!
 
 Set `tls.enabled` to true, `tls.selfSigned` to true in `config.json` and relaunch the application.
 
@@ -31,7 +31,7 @@ After change, point url to `wss://127.0.0.1:12212` instead of `ws://127.0.0.1:12
 
 ### Enable WebSocket Secure (WSS) with user-provided certificate
 
-Available since Version 0.9 (Unreleased)
+Available since Version 0.9
 
 Copy your certificate and private key to `tls` directory.
 
